@@ -11,11 +11,12 @@ redirect_from:
 
 <div class="profile-document">
   <p>
-    The current resume reflects experience through March 2025 to the present at Skywork AI and was refreshed on April 20, 2026.
+    Updated December 2026 — covering Beipo · Qijizhifeng (NeoLab), Skywork AI, Baichuan Inc., ByteDance Seed / AI Lab, and Fudan NLP.
   </p>
   <div class="profile-links">
-    <a class="profile-link profile-link--primary" href="{{ base_path }}/cv.pdf">Download PDF</a>
-    <a class="profile-link" href="mailto:weyshioncn@gmail.com">Contact by Email</a>
+    <a class="profile-link profile-link--primary" href="{{ base_path }}/cv.pdf">Download English PDF</a>
+    <a class="profile-link" href="{{ base_path }}/cv_zh.pdf">下载中文简历 PDF</a>
     <a class="profile-link" href="https://scholar.google.com/citations?user=-DlGT8IAAAAJ&hl=en">Google Scholar</a>
+    <a class="profile-link" href="mailto:weyshioncn@gmail.com">Contact by Email</a>
   </div>
 </div>
