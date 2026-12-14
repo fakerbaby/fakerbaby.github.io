@@ -116,7 +116,7 @@ redirect_from:
             <h3 class="bento-card__title"><a href="https://github.com/OpenLMLab/MOSS-RLHF">MOSS-RLHF<span class="bento-ext">↗</span></a></h3>
             <span class="bento-card__year">2023</span>
           </div>
-          <p class="bento-card__desc">Open-source RLHF stack with PPO kernels</p>
+          <p class="bento-card__desc">Open-source LLM RL stack with PPO kernels</p>
         </div>
         <div class="bento-pills">
           <span class="apple-pill">1.4k+ ★</span>
