@@ -22,7 +22,7 @@ body {
   box-shadow: none;
 
   &__inner-wrap {
-    max-width: 860px;
+    max-width: 860px !important;
     margin-left: auto;
     margin-right: auto;
     padding: 0.85rem 1.25rem;
@@ -133,6 +133,7 @@ body {
 }
 
 /* Centered 860px Layout Container */
+#main.home-main,
 .home-main {
   max-width: 860px;
   margin: 2rem auto 0;
